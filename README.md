@@ -1,7 +1,11 @@
 <!-- NÍVELSOFTS | ORGANIZATION PROFILE -->
 <div align="center">
 
-<img src="./assets/banner.svg" width="100%" alt="NívelSofts — Tecnologia que eleva negócios" />
+<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0B0716,45:3C00CC,75:4800FC,100:9C6CFC&amp;height=260&amp;section=header&amp;text=N%C3%ADvelSofts&amp;fontSize=72&amp;fontColor=FFFFFF&amp;fontAlignY=36&amp;desc=Tecnologia%20que%20eleva%20neg%C3%B3cios&amp;descSize=20&amp;descAlignY=57&amp;animation=fadeIn" width="100%" alt="NívelSofts — Tecnologia que eleva negócios" />
+
+<br />
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=600&amp;size=20&amp;duration=3000&amp;pause=1100&amp;color=9C6CFC&amp;center=true&amp;vCenter=true&amp;width=700&amp;lines=Transformamos+ideias+em+software.;Constru%C3%ADmos+solu%C3%A7%C3%B5es+para+neg%C3%B3cios+reais.;Engenharia+de+software+orientada+%C3%A0+evolu%C3%A7%C3%A3o." alt="Transformamos ideias em software" />
 
 <br />
 
@@ -24,7 +28,7 @@
 
 <a name="sobre"></a>
 
-<img src="./assets/title-sobre.svg" width="100%" alt="Sobre nós" />
+<img src="https://capsule-render.vercel.app/api?type=rect&amp;color=0:0B0716,45:3C00CC,75:4800FC,100:9C6CFC&amp;height=70&amp;text=01%20%20%7C%20%20Sobre%20n%C3%B3s&amp;fontSize=28&amp;fontColor=FFFFFF" width="100%" alt="Sobre nós" />
 
 A **NívelSofts** é uma software house voltada à transformação digital de empresas e comércios. Unimos **estratégia, design e engenharia de software** para transformar necessidades de negócio em produtos digitais sob medida.
 
@@ -41,7 +45,18 @@ const nivelSofts = {
 
 ### O significado da nossa marca
 
-<img src="./assets/brand.svg" width="100%" alt="Nível representa evolução: movimento constante em direção a um patamar superior de eficiência, qualidade e maturidade digital. Softs representa tecnologia: o software como instrumento para materializar ideias, conectar processos e criar novas possibilidades de negócio." />
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3>🟣 NÍVEL / Evolução</h3>
+<p>Representa o movimento constante em direção a um patamar superior de eficiência, qualidade e maturidade digital.</p>
+</td>
+<td width="50%" valign="top">
+<h3>💻 SOFTS / Tecnologia</h3>
+<p>Representa o software como instrumento para materializar ideias, conectar processos e criar novas possibilidades de negócio.</p>
+</td>
+</tr>
+</table>
 
 > **Nosso propósito é transformar tecnologia em evolução concreta para os negócios.**
 
@@ -49,15 +64,46 @@ const nivelSofts = {
 
 <a name="solucoes"></a>
 
-<img src="./assets/title-solucoes.svg" width="100%" alt="Soluções" />
+<img src="https://capsule-render.vercel.app/api?type=rect&amp;color=0:0B0716,45:3C00CC,75:4800FC,100:9C6CFC&amp;height=70&amp;text=02%20%20%7C%20%20Solu%C3%A7%C3%B5es&amp;fontSize=28&amp;fontColor=FFFFFF" width="100%" alt="Soluções" />
 
-<img src="./assets/solutions.svg" width="100%" alt="Sistemas sob medida; experiências web; aplicações mobile; automação e integrações; gestão e agendamentos; dados e inteligência." />
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3>🧩 Sistemas sob medida</h3>
+<p>Plataformas de gestão, portais e aplicações alinhadas às regras de negócio de cada empresa.</p>
+</td>
+<td width="50%" valign="top">
+<h3>🌐 Experiências web</h3>
+<p>Sites institucionais, landing pages e experiências digitais orientadas à marca, performance e conversão.</p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>📱 Aplicações mobile</h3>
+<p>Experiências móveis e aplicações responsivas para aproximar empresas de seus usuários.</p>
+</td>
+<td width="50%" valign="top">
+<h3>⚙️ Automação e integrações</h3>
+<p>APIs, webhooks e fluxos automatizados para conectar ferramentas e reduzir atividades manuais.</p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>📅 Gestão e agendamentos</h3>
+<p>Soluções para organizar atendimentos, operações e informações em ambientes digitais.</p>
+</td>
+<td width="50%" valign="top">
+<h3>📊 Dados e inteligência</h3>
+<p>Dashboards, indicadores e aplicações de IA quando agregam valor ao processo empresarial.</p>
+</td>
+</tr>
+</table>
 
 <br />
 
 <a name="tecnologia"></a>
 
-<img src="./assets/title-tecnologia.svg" width="100%" alt="Engenharia e tecnologia" />
+<img src="https://capsule-render.vercel.app/api?type=rect&amp;color=0:0B0716,45:3C00CC,75:4800FC,100:9C6CFC&amp;height=70&amp;text=03%20%20%7C%20%20Engenharia%20%26%20Tecnologia&amp;fontSize=28&amp;fontColor=FFFFFF" width="100%" alt="Engenharia &amp; Tecnologia" />
 
 <div align="center">
 
@@ -128,9 +174,13 @@ const nivelSofts = {
 
 <a name="metodologia"></a>
 
-<img src="./assets/title-metodologia.svg" width="100%" alt="Como construímos" />
+<img src="https://capsule-render.vercel.app/api?type=rect&amp;color=0:0B0716,45:3C00CC,75:4800FC,100:9C6CFC&amp;height=70&amp;text=04%20%20%7C%20%20Como%20constru%C3%ADmos&amp;fontSize=28&amp;fontColor=FFFFFF" width="100%" alt="Como construímos" />
 
-<img src="./assets/pipeline.svg" width="100%" alt="Descoberta, Estratégia, Design, Engenharia, Validação e Evolução" />
+```mermaid
+%%{init: {'theme':'base','themeVariables':{'primaryColor':'#4800FC','primaryTextColor':'#FFFFFF','primaryBorderColor':'#9C6CFC','lineColor':'#9C6CFC'}}}%%
+flowchart LR
+  A[01 Descoberta] --> B[02 Estratégia] --> C[03 Design] --> D[04 Engenharia] --> E[05 Validação] --> F[06 Evolução]
+```
 
 | Etapa | Direcionamento |
 | :--- | :--- |
@@ -145,15 +195,36 @@ const nivelSofts = {
 
 <a name="cultura"></a>
 
-<img src="./assets/title-cultura.svg" width="100%" alt="Cultura de engenharia" />
+<img src="https://capsule-render.vercel.app/api?type=rect&amp;color=0:0B0716,45:3C00CC,75:4800FC,100:9C6CFC&amp;height=70&amp;text=05%20%20%7C%20%20Cultura%20de%20engenharia&amp;fontSize=28&amp;fontColor=FFFFFF" width="100%" alt="Cultura de engenharia" />
 
-<img src="./assets/culture.svg" width="100%" alt="Qualidade por construção; segurança e privacidade; escalabilidade consciente; valor antes da complexidade." />
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3>✅ Qualidade por construção</h3>
+<p>Arquitetura coerente, revisão de código, testes proporcionais ao risco e documentação útil.</p>
+</td>
+<td width="50%" valign="top">
+<h3>🔒 Segurança e privacidade</h3>
+<p>Controle de acesso, proteção de dados e tratamento responsável de informações desde o planejamento.</p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>📈 Escalabilidade consciente</h3>
+<p>Decisões técnicas adequadas à realidade do produto e preparadas para sua evolução.</p>
+</td>
+<td width="50%" valign="top">
+<h3>🎯 Valor antes da complexidade</h3>
+<p>Priorização de soluções sustentáveis, manutenção simples e resultados relevantes para o negócio.</p>
+</td>
+</tr>
+</table>
 
 <br />
 
 <a name="direcao"></a>
 
-<img src="./assets/title-direcao.svg" width="100%" alt="Direcionamento institucional" />
+<img src="https://capsule-render.vercel.app/api?type=rect&amp;color=0:0B0716,45:3C00CC,75:4800FC,100:9C6CFC&amp;height=70&amp;text=06%20%20%7C%20%20Direcionamento&amp;fontSize=28&amp;fontColor=FFFFFF" width="100%" alt="Direcionamento" />
 
 > **🎯 Missão**<br />
 > Desenvolver soluções digitais personalizadas que simplifiquem operações e ampliem as possibilidades de crescimento das empresas.
@@ -168,7 +239,7 @@ const nivelSofts = {
 
 <a name="github"></a>
 
-<img src="./assets/title-github.svg" width="100%" alt="Nosso GitHub" />
+<img src="https://capsule-render.vercel.app/api?type=rect&amp;color=0:0B0716,45:3C00CC,75:4800FC,100:9C6CFC&amp;height=70&amp;text=07%20%20%7C%20%20Nosso%20GitHub&amp;fontSize=28&amp;fontColor=FFFFFF" width="100%" alt="Nosso GitHub" />
 
 Este espaço reúne a identidade técnica da NívelSofts, seus projetos públicos, iniciativas de engenharia e documentação compartilhável.
 
@@ -179,7 +250,7 @@ Este espaço reúne a identidade técnica da NívelSofts, seus projetos público
 
 <div align="center">
 
-<img src="./assets/footer.svg" width="100%" alt="O próximo nível começa aqui" />
+<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0B0716,45:3C00CC,75:4800FC,100:9C6CFC&amp;height=180&amp;section=footer&amp;text=O%20pr%C3%B3ximo%20n%C3%ADvel%20come%C3%A7a%20aqui&amp;fontSize=34&amp;fontColor=FFFFFF&amp;fontAlignY=68" width="100%" alt="O próximo nível começa aqui" />
 
 <sub>© 2026 NívelSofts · Software Engineering & Digital Solutions</sub>
 
