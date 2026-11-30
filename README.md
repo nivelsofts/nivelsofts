@@ -28,7 +28,7 @@
 
 <a name="sobre"></a>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&amp;color=0:0B0716,45:3C00CC,75:4800FC,100:9C6CFC&amp;height=70&amp;text=01%20%20%7C%20%20Sobre%20n%C3%B3s&amp;fontSize=28&amp;fontColor=FFFFFF" width="100%" alt="Sobre nós" />
+<img src="https://capsule-render.vercel.app/api?type=rect&amp;color=0:0B0716,45:3C00CC,75:4800FC,100:9C6CFC&amp;height=70&amp;text=Sobre%20n%C3%B3s&amp;fontSize=28&amp;fontColor=FFFFFF" width="100%" alt="Sobre nós" />
 
 A **NívelSofts** é uma software house voltada à transformação digital de empresas e comércios. Unimos **estratégia, design e engenharia de software** para transformar necessidades de negócio em produtos digitais sob medida.
 
@@ -64,7 +64,7 @@ const nivelSofts = {
 
 <a name="solucoes"></a>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&amp;color=0:0B0716,45:3C00CC,75:4800FC,100:9C6CFC&amp;height=70&amp;text=02%20%20%7C%20%20Solu%C3%A7%C3%B5es&amp;fontSize=28&amp;fontColor=FFFFFF" width="100%" alt="Soluções" />
+<img src="https://capsule-render.vercel.app/api?type=rect&amp;color=0:0B0716,45:3C00CC,75:4800FC,100:9C6CFC&amp;height=70&amp;text=Solu%C3%A7%C3%B5es&amp;fontSize=28&amp;fontColor=FFFFFF" width="100%" alt="Soluções" />
 
 <table>
 <tr>
@@ -101,9 +101,7 @@ const nivelSofts = {
 
 <br />
 
-<a name="tecnologia"></a>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&amp;color=0:0B0716,45:3C00CC,75:4800FC,100:9C6CFC&amp;height=70&amp;text=03%20%20%7C%20%20Engenharia%20%26%20Tecnologia&amp;fontSize=28&amp;fontColor=FFFFFF" width="100%" alt="Engenharia &amp; Tecnologia" />
+<img src="https://capsule-render.vercel.app/api?type=rect&amp;color=0:0B0716,45:3C00CC,75:4800FC,100:9C6CFC&amp;height=70&amp;text=Engenharia%20e%20Tecnologia&amp;fontSize=28&amp;fontColor=FFFFFF" width="100%" alt="Engenharia e Tecnologia" />
 
 <div align="center">
 
@@ -174,7 +172,7 @@ const nivelSofts = {
 
 <a name="metodologia"></a>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&amp;color=0:0B0716,45:3C00CC,75:4800FC,100:9C6CFC&amp;height=70&amp;text=04%20%20%7C%20%20Como%20constru%C3%ADmos&amp;fontSize=28&amp;fontColor=FFFFFF" width="100%" alt="Como construímos" />
+<img src="https://capsule-render.vercel.app/api?type=rect&amp;color=0:0B0716,45:3C00CC,75:4800FC,100:9C6CFC&amp;height=70&amp;text=Como%20constru%C3%ADmos&amp;fontSize=28&amp;fontColor=FFFFFF" width="100%" alt="Como construímos" />
 
 ```mermaid
 %%{init: {'theme':'base','themeVariables':{'primaryColor':'#4800FC','primaryTextColor':'#FFFFFF','primaryBorderColor':'#9C6CFC','lineColor':'#9C6CFC'}}}%%
@@ -195,7 +193,7 @@ flowchart LR
 
 <a name="cultura"></a>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&amp;color=0:0B0716,45:3C00CC,75:4800FC,100:9C6CFC&amp;height=70&amp;text=05%20%20%7C%20%20Cultura%20de%20engenharia&amp;fontSize=28&amp;fontColor=FFFFFF" width="100%" alt="Cultura de engenharia" />
+<img src="https://capsule-render.vercel.app/api?type=rect&amp;color=0:0B0716,45:3C00CC,75:4800FC,100:9C6CFC&amp;height=70&amp;text=Cultura%20de%20engenharia&amp;fontSize=28&amp;fontColor=FFFFFF" width="100%" alt="Cultura de engenharia" />
 
 <table>
 <tr>
@@ -224,7 +222,7 @@ flowchart LR
 
 <a name="direcao"></a>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&amp;color=0:0B0716,45:3C00CC,75:4800FC,100:9C6CFC&amp;height=70&amp;text=06%20%20%7C%20%20Direcionamento&amp;fontSize=28&amp;fontColor=FFFFFF" width="100%" alt="Direcionamento" />
+<img src="https://capsule-render.vercel.app/api?type=rect&amp;color=0:0B0716,45:3C00CC,75:4800FC,100:9C6CFC&amp;height=70&amp;text=Direcionamento&amp;fontSize=28&amp;fontColor=FFFFFF" width="100%" alt="Direcionamento" />
 
 > **🎯 Missão**<br />
 > Desenvolver soluções digitais personalizadas que simplifiquem operações e ampliem as possibilidades de crescimento das empresas.
@@ -239,7 +237,7 @@ flowchart LR
 
 <a name="github"></a>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&amp;color=0:0B0716,45:3C00CC,75:4800FC,100:9C6CFC&amp;height=70&amp;text=07%20%20%7C%20%20Nosso%20GitHub&amp;fontSize=28&amp;fontColor=FFFFFF" width="100%" alt="Nosso GitHub" />
+<img src="https://capsule-render.vercel.app/api?type=rect&amp;color=0:0B0716,45:3C00CC,75:4800FC,100:9C6CFC&amp;height=70&amp;text=Nosso%20GitHub&amp;fontSize=28&amp;fontColor=FFFFFF" width="100%" alt="Nosso GitHub" />
 
 Este espaço reúne a identidade técnica da NívelSofts, seus projetos públicos, iniciativas de engenharia e documentação compartilhável.
 
