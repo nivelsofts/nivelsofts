@@ -1,75 +1,50 @@
+<!-- NÍVELSOFTS | ORGANIZATION PROFILE -->
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: light)" srcset="./assets/logo-light.png">
-    <img src="./assets/logo.png" alt="NívelSofts" width="540">
-  </picture>
-  <h3>Elevamos negócios através da tecnologia.</h3>
-  <p>Engenharia de software · Soluções digitais · Transformação empresarial</p>
-</div>Quem somos
-A NívelSofts é uma software house brasileira voltada ao desenvolvimento de soluções digitais sob medida para empresas. Nosso trabalho conecta estratégia de negócio, design de produto e engenharia de software para transformar desafios operacionais em oportunidades de evolução.
+  <img src="./assets/banner.png" width="100%" alt="NívelSofts — Tecnologia que eleva negócios" />
+  <br />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=600&amp;size=20&amp;duration=3000&amp;pause=1100&amp;color=A78BFA&amp;center=true&amp;vCenter=true&amp;width=850&amp;lines=Transformamos+ideias+em+software.%3BConstru%C3%ADmos+solu%C3%A7%C3%B5es+para+neg%C3%B3cios+reais.%3BEngenharia+de+software+orientada+%C3%A0+evolu%C3%A7%C3%A3o." alt="Transformamos ideias em software" />
+  <br />
+  <img src="https://img.shields.io/badge/SOFTWARE_HOUSE-5B21B6?style=for-the-badge" alt="Software House" />
+  <img src="https://img.shields.io/badge/B2B-24143D?style=for-the-badge" alt="B2B" />
+  <img src="https://img.shields.io/badge/BRASIL-171221?style=for-the-badge" alt="Brasil" />
+  <br /><br />
+  <a href="#sobre-nós">Sobre nós</a> · <a href="#soluções">Soluções</a> · <a href="#engenharia--tecnologia">Tecnologia</a> · <a href="#como-construímos">Metodologia</a>
+</div><img src="./assets/divider.svg" width="100%" alt="" />Sobre nós
+A NívelSofts é uma software house voltada à transformação digital de empresas e comércios. Unimos estratégia, design e engenharia de software para transformar necessidades de negócio em produtos digitais sob medida.
 
-Acreditamos que a tecnologia deve servir ao negócio, e não o contrário. Por isso, nossa proposta começa pela compreensão do contexto de cada organização: seus processos, necessidades, pessoas e objetivos. A partir dessa compreensão, buscamos construir produtos que façam sentido hoje e possam evoluir amanhã.
-Nossa identidade
-Nível representa a evolução contínua: superar limitações, aprimorar processos e alcançar novos patamares de desempenho. Softs representa o software como instrumento dessa transformação.
+Nosso trabalho começa antes da primeira linha de código: buscamos compreender a operação, identificar oportunidades de melhoria e construir soluções que façam sentido para quem administra e para quem utiliza o sistema.
+O significado da nossa marca
+<table><tr><td width="50%" valign="top"><h3>NÍVEL / Evolução</h3>Representa o movimento constante em direção a um patamar superior de eficiência, qualidade e maturidade digital.</td><td width="50%" valign="top"><h3>SOFTS / Tecnologia</h3>Representa o software como instrumento para materializar ideias, conectar processos e criar novas possibilidades de negócio.</td></tr></table>Nosso propósito é transformar tecnologia em evolução concreta para os negócios.
 
-A união desses conceitos expressa nossa razão de existir: elevar a capacidade das empresas por meio de soluções tecnológicas construídas com propósito.
-Não desenvolvemos tecnologia apenas para digitalizar o presente. Construímos soluções para viabilizar o próximo nível dos negócios.
-
-O que construímos
-Área de atuação	Valor para o negócio
-Software sob medida	Sistemas alinhados às particularidades da operação, sem impor processos genéricos.
-Sistemas de gestão	Centralização de informações, organização de fluxos e apoio à tomada de decisão.
-Aplicações web e plataformas digitais	Experiências funcionais, acessíveis e preparadas para evolução.
-Sites institucionais e landing pages	Presença digital alinhada ao posicionamento da marca e aos objetivos comerciais.
-Agendamento e atendimento digital	Simplificação da jornada de atendimento e redução de tarefas administrativas.
-Integrações e automações	Comunicação entre sistemas e redução de atividades repetitivas.
-
-
-Direcionamento estratégico
-Missão — Desenvolver soluções digitais que resolvam problemas reais, ampliem a eficiência operacional e contribuam para o crescimento sustentável das empresas.
-
-Visão — Consolidar a NívelSofts como uma referência em engenharia de software e transformação digital, reconhecida pela qualidade das soluções e pela construção de relações duradouras com seus clientes.
-
-Princípios
-- Excelência técnica: qualidade como parte do processo, não apenas da entrega.
-- Orientação ao negócio: decisões tecnológicas fundamentadas em necessidades reais.
-- Transparência: comunicação clara sobre escopo, decisões, riscos e evolução.
-- Responsabilidade: respeito à segurança, à privacidade e à continuidade dos produtos.
-- Evolução contínua: aprendizado, melhoria e adaptação como fundamentos da engenharia.
-Da estratégia à engenharia
-Nossa abordagem proposta organiza o desenvolvimento em etapas complementares, com validação contínua e decisões proporcionais à complexidade de cada projeto.
-Etapa	Objetivo
-01 — Descoberta	Compreender o problema, os usuários e os objetivos empresariais.
-02 — Planejamento	Definir requisitos, prioridades, arquitetura e critérios de sucesso.
-03 — Design de produto	Estruturar jornadas, interfaces e experiências orientadas ao usuário.
-04 — Engenharia	Implementar a solução de maneira incremental, organizada e sustentável.
-05 — Validação	Verificar requisitos, comportamento, segurança e qualidade da entrega.
-06 — Implantação e evolução	Planejar a publicação, acompanhar resultados e orientar melhorias.
-
-
-```mermaid
-flowchart LR
- A[Descoberta] --> B[Planejamento]
- B --> C[Design]
- C --> D[Engenharia]
- D --> E[Validação]
- E --> F[Implantação]
- F --> G[Evolução]
- G -. Aprendizado .-> B
-```
-Cultura de engenharia
-Buscamos adotar práticas que favoreçam a confiabilidade e a longevidade do software:
-- Arquitetura modular, manutenção facilitada e decisões técnicas documentadas.
-- Controle de versão, revisão de código e colaboração estruturada.
-- Testes proporcionais ao risco e à criticidade de cada funcionalidade.
-- Segurança e privacidade consideradas desde a concepção.
-- Automação de entregas, observabilidade e acompanhamento de falhas quando aplicáveis.
-- Interfaces responsivas, acessibilidade e atenção ao desempenho.
-A escolha de tecnologias deve considerar o contexto do projeto, o custo de manutenção e as necessidades de evolução, evitando complexidade desnecessária.
-Nosso GitHub
-Esta organização representa o espaço de engenharia da NívelSofts, destinado à organização de projetos, componentes, ferramentas e iniciativas de desenvolvimento. A documentação e as políticas de acesso de cada repositório devem respeitar a natureza do projeto e a confidencialidade dos clientes.
+<img src="./assets/divider.svg" width="100%" alt="" />Soluções
+<table>
+<tr><td width="50%" valign="top"><h3>01 / Sistemas sob medida</h3>Plataformas de gestão, portais e aplicações alinhadas às regras de negócio de cada empresa.</td><td width="50%" valign="top"><h3>02 / Experiências web</h3>Sites institucionais, landing pages e experiências digitais orientadas à marca, performance e conversão.</td></tr>
+<tr><td valign="top"><h3>03 / Aplicações mobile</h3>Experiências móveis e aplicações responsivas para aproximar empresas de seus usuários.</td><td valign="top"><h3>04 / Automação e integrações</h3>APIs, webhooks e fluxos automatizados para conectar ferramentas e reduzir atividades manuais.</td></tr>
+<tr><td valign="top"><h3>05 / Gestão e agendamentos</h3>Soluções para organizar atendimentos, operações e informações em ambientes digitais.</td><td valign="top"><h3>06 / Dados e inteligência</h3>Dashboards, indicadores e aplicações de IA quando agregam valor ao processo empresarial.</td></tr>
+</table><img src="./assets/divider.svg" width="100%" alt="" />Engenharia & tecnologia
 <div align="center">
-  <strong>O próximo nível do seu negócio começa aqui.</strong>
-  <p>NívelSofts · Engenharia de software e soluções digitais</p>
-  <sub>Aracaju, Sergipe — Brasil</sub>
+<p>Escolhemos tecnologias de acordo com o problema, não apenas com tendências.</p>
+<img src="https://skillicons.dev/icons?i=react,nextjs,angular,ts,tailwind,nodejs,nestjs,express,cs,dotnet,python,fastapi,flutter,dart,postgres,supabase,prisma,firebase,docker,git,github,figma,vercel,cloudflare&perline=9&theme=dark" alt="Tecnologias" />
+</div><details><summary><b>Front-end</b></summary><br /><div align="center"><img src="https://skillicons.dev/icons?i=react,nextjs,angular,ts,tailwind&perline=9&theme=dark" alt="Tecnologias" /><p>Interfaces responsivas, acessíveis e orientadas à experiência.</p></div></details><details><summary><b>Back-end & APIs</b></summary><br /><div align="center"><img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,cs,dotnet,python,fastapi&perline=9&theme=dark" alt="Tecnologias" /><p>Regras de negócio, serviços e integrações.</p></div></details><details><summary><b>Dados & persistência</b></summary><br /><div align="center"><img src="https://skillicons.dev/icons?i=postgres,supabase,prisma,firebase&perline=9&theme=dark" alt="Tecnologias" /><p>Modelagem, integridade e acesso a dados.</p></div></details><details><summary><b>Mobile</b></summary><br /><div align="center"><img src="https://skillicons.dev/icons?i=flutter,dart&perline=9&theme=dark" alt="Tecnologias" /><p>Experiências multiplataforma.</p></div></details><details><summary><b>Infraestrutura & entrega</b></summary><br /><div align="center"><img src="https://skillicons.dev/icons?i=docker,git,github,githubactions,vercel,cloudflare&perline=9&theme=dark" alt="Tecnologias" /><p>Versionamento, ambientes e automação de entregas.</p></div></details><details><summary><b>Design & produto</b></summary><br /><div align="center"><img src="https://skillicons.dev/icons?i=figma&perline=9&theme=dark" alt="Tecnologias" /><p>Prototipação e experiência do usuário.</p></div></details><img src="./assets/divider.svg" width="100%" alt="" />Como construímos
+Etapa	Direcionamento
+01 Descoberta	Entender o contexto, as necessidades e os objetivos do negócio.
+02 Estratégia	Definir escopo, prioridades, arquitetura e critérios de sucesso.
+03 Design	Projetar fluxos e interfaces centrados no usuário.
+04 Engenharia	Implementar funcionalidades com código organizado e versionado.
+05 Validação	Verificar regras de negócio, segurança, usabilidade e desempenho.
+06 Evolução	Acompanhar necessidades e aprimorar a solução de forma incremental.
+
+
+<img src="./assets/divider.svg" width="100%" alt="" />Cultura de engenharia
+<table><tr><td width="50%" valign="top"><h3>Qualidade por construção</h3>Arquitetura coerente, revisão de código, testes proporcionais ao risco e documentação útil.</td><td width="50%" valign="top"><h3>Segurança e privacidade</h3>Controle de acesso, proteção de dados e tratamento responsável de informações desde o planejamento.</td></tr><tr><td valign="top"><h3>Escalabilidade consciente</h3>Decisões técnicas adequadas à realidade do produto e preparadas para sua evolução.</td><td valign="top"><h3>Valor antes da complexidade</h3>Priorização de soluções sustentáveis, manutenção simples e resultados relevantes para o negócio.</td></tr></table><img src="./assets/divider.svg" width="100%" alt="" />Direcionamento institucional
+Missão — Desenvolver soluções digitais personalizadas que simplifiquem operações e ampliem as possibilidades de crescimento das empresas.
+
+Visão — Construir uma software house reconhecida pela qualidade de engenharia, confiança e capacidade de transformar desafios em produtos digitais relevantes.
+
+Princípios — Transparência, responsabilidade, excelência técnica, colaboração e evolução contínua.
+<img src="./assets/divider.svg" width="100%" alt="" />Nosso GitHub
+Este espaço reúne a identidade técnica da NívelSofts, seus projetos públicos, iniciativas de engenharia e documentação compartilhável. Projetos de clientes e informações confidenciais devem permanecer em ambientes com acesso controlado.
+<div align="center">
+  <img src="./assets/footer.svg" width="100%" alt="O próximo nível começa aqui" />
+  <sub>© 2026 NívelSofts · Software Engineering & Digital Solutions</sub>
 </div>
